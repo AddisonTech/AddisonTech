@@ -1,6 +1,8 @@
 # Addison Smith
 
-Controls Application Engineer at Mantis Innovation. I work on BMS and SCADA for data centers and industrial plants, and build the applied AI and OT data tools around them.
+Controls Manager at STACK Infrastructure | Data Center BMS & EPMS | Ignition Gold | Applied AI
+
+My background is BMS and SCADA for data centers and industrial plants, and I build applied AI and OT data tools for controls.
 
 Industrial automation taught me how things actually break. Most of what I build here comes out of that: tooling for the OT data plane, and AI that assists an engineer without ever touching the building.
 
@@ -37,6 +39,6 @@ Industrial automation taught me how things actually break. Most of what I build 
 
 ## Background
 
-Vertiv → AIRSYS → Daedalus Industrial → Mantis Innovation. Switchgear wiring to controls application engineering. Rockwell Studio 5000, FactoryTalk View, Ignition, Niagara, BACnet/Modbus. Ignition Gold certified. Finishing a BS in IT (AI/ML and Data Analytics) at ECPI, February 2027.
+Vertiv → AIRSYS → Daedalus Industrial → Mantis Innovation → STACK Infrastructure. Switchgear wiring to controls management. Rockwell Studio 5000, FactoryTalk View, Ignition, Niagara, BACnet/Modbus. Ignition Gold certified. Finishing a BS in IT (AI/ML and Data Analytics) at ECPI, February 2027.
 
 [Portfolio](https://addisontech.github.io) · [LinkedIn](https://linkedin.com/in/addison-smith-tech) · [Blog](https://addisonsmithdev.wordpress.com)
