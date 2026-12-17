@@ -6,8 +6,6 @@ My background is BMS and SCADA for data centers and industrial plants, and I bui
 
 Industrial automation taught me how things actually break. Most of what I build here comes out of that: tooling for the OT data plane, and AI that assists an engineer without ever touching the building.
 
-I also run [Sixophor Software](https://sixophor.com/), a family-run studio in Upstate South Carolina building websites, dashboards and workflow automation for small businesses.
-
 ## OT data infrastructure
 
 | Project | What it does |
@@ -38,6 +36,8 @@ I also run [Sixophor Software](https://sixophor.com/), a family-run studio in Up
 |---|---|
 | [Stoa](https://github.com/AddisonTech/Stoa) | Daily stock trading system that has to beat just holding SPY, on risk, before it touches real money. Pre-registered trials and walk-forward validation, with every result published. [Report](https://addisontech.github.io/Stoa/) |
 | [Easymoose-racing-software](https://github.com/AddisonTech/Easymoose-racing-software) | RFID chip timing for road races, built for my wife's running company. First live race: 18,344 tag reads, 143 finishers, results posted the same morning |
+
+I also run [Sixophor Software](https://sixophor.com/), a family-run studio in Upstate South Carolina building websites, dashboards and workflow automation for small businesses.
 
 ## Background
 
