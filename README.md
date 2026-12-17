@@ -6,6 +6,8 @@ My background is BMS and SCADA for data centers and industrial plants, and I bui
 
 Industrial automation taught me how things actually break. Most of what I build here comes out of that: tooling for the OT data plane, and AI that assists an engineer without ever touching the building.
 
+I also run [Sixophor Software](https://sixophor.com/), a family-run studio in Upstate South Carolina building websites, dashboards and workflow automation for small businesses.
+
 ## OT data infrastructure
 
 | Project | What it does |
