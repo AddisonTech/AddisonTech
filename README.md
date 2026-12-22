@@ -2,33 +2,26 @@
 
 Controls Manager at STACK Infrastructure | Data Center BMS & EPMS | Ignition Gold | Applied AI
 
-My background is BMS and SCADA for data centers and industrial plants, and I build applied AI and OT data tools for controls.
+I build AI and OT data tools for controls engineers. The engineer makes the call; the software does the digging.
 
-Industrial automation taught me how things actually break. Most of what I build here comes out of that: tooling for the OT data plane, and AI that assists an engineer without ever touching the building.
+## Start here
 
-## OT data infrastructure
+| Project | What it does | Evidence |
+|---|---|---|
+| [Hyperbolic](https://github.com/AddisonTech/Hyperbolic) | AI supervisor for a simulated building district, with a safety check on every action | Sealed holdout: cost down 7.7% against the no control baseline. Pre-registered tests, failed ones included. [Replay viewer](https://addisontech.github.io/Hyperbolic/) |
+| [controls_submittal_review_agent](https://github.com/AddisonTech/controls_submittal_review_agent) | Checks a controls submittal against its spec and drafts review comments. Never approves or rejects | Best engine caught 28 of 29 planted errors with no wrong comments on a synthetic holdout |
+| [bms-alarm-triage-agent](https://github.com/AddisonTech/bms-alarm-triage-agent) | Turns a raw alarm queue into a short ranked list, with trend evidence for each item | Synthetic utility outage: 24 journal entries become 1 ranked item. [Live showcase](https://addisontech.github.io/bms-alarm-triage-agent/) |
+| [power-dashboard](https://github.com/AddisonTech/power-dashboard) | Simulated data center power system with Modbus, ISA-18.2 alarms and trending | [Live demo](https://power-dashboard-vd3w.onrender.com): trigger an outage and triage the alarms |
 
-| Project | What it does |
-|---|---|
-| [ot-stack](https://github.com/AddisonTech/ot-stack) | One-command Compose demo of the data plane: mosquitto → Iris → Clio |
-| [Hermes](https://github.com/AddisonTech/Hermes) | OPC-UA bridge and MCP server for AI agent access to plant-floor data (Rust) |
-| [Iris](https://github.com/AddisonTech/Iris) | MQTT/Sparkplug bridge: subscribe, expose via REST + MCP, forward to a historian |
-| [Clio](https://github.com/AddisonTech/Clio) | Zero-infra SQLite time-series historian for the OT stack |
-| [ModBridge](https://github.com/AddisonTech/ModBridge) | Modbus TCP collector in Rust: live polling, CSV logging, REST API. Python port: [ModBridge_py](https://github.com/AddisonTech/ModBridge_py) |
-| [Mnemosyne](https://github.com/AddisonTech/Mnemosyne) | Immutable Modbus register ledger; every poll hashed into a tamper-evident chain |
-| [Niagara_MCP](https://github.com/AddisonTech/Niagara_MCP) | MCP server for Tridium Niagara stations (points, BQL, alarms, history), imported from [mefodiytr/niagaramcp](https://github.com/mefodiytr/niagaramcp). I made it build standalone for Niagara 4.14 and 4.15 and fixed its alarm tools on the file-based alarm database |
-
-## Applied AI for controls
+## OT data tools
 
 | Project | What it does |
 |---|---|
-| [bms-alarm-triage-agent](https://github.com/AddisonTech/bms-alarm-triage-agent) | Turns a raw BMS alarm queue into a short ranked list of what to look at first. ANSI/ISA-18.2 classification, deterministic core, LLM only at the explanation step |
-| [controls_submittal_review_agent](https://github.com/AddisonTech/controls_submittal_review_agent) | Cross-checks a controls submittal (drawings, points list, sequence of operation) and drafts review comments with evidence. Plain-code rule checks, with a local model sorting real errors from drafting conventions. Never approves or rejects |
-| [power-dashboard](https://github.com/AddisonTech/power-dashboard) | Simulated data center electrical system (utility, UPS, generator, ATS, PDUs) with Modbus collection, alarm management, and trending. Trigger an outage and hand the alarm flood to the triage agent. [Live demo](https://power-dashboard-vd3w.onrender.com) |
-| [Hyperbolic](https://github.com/AddisonTech/Hyperbolic) | AI supervisor on a simulated building district that tries to beat the stock control sequence on cost, emissions, and comfort. Deterministic safety envelope on every action. [Replay viewer](https://addisontech.github.io/Hyperbolic/) |
-| [Argus](https://github.com/AddisonTech/Argus) | Watches live Modbus registers for anomalies and explains them in plain English |
-| [Vision_Inspect](https://github.com/AddisonTech/Vision_Inspect) | Local VLM visual inspection: defect detection, OCR, anomaly classification |
-| [Smith_Agentic](https://github.com/AddisonTech/Smith_Agentic) | Local multi-agent system on CrewAI + Ollama. No cloud dependencies |
+| [Hermes](https://github.com/AddisonTech/Hermes) | OPC-UA bridge (Rust) and MCP server (Python). Writes are off by default |
+| [ot-stack](https://github.com/AddisonTech/ot-stack) | Docker Compose demo: MQTT broker to [Iris](https://github.com/AddisonTech/Iris) to [Clio](https://github.com/AddisonTech/Clio) |
+| [ModBridge](https://github.com/AddisonTech/ModBridge) | Modbus TCP collector in Rust, with a [Python port](https://github.com/AddisonTech/ModBridge_py) |
+
+Also: [Argus](https://github.com/AddisonTech/Argus), [Mnemosyne](https://github.com/AddisonTech/Mnemosyne), [Vision_Inspect](https://github.com/AddisonTech/Vision_Inspect), [Smith_Agentic](https://github.com/AddisonTech/Smith_Agentic), and [Niagara_MCP](https://github.com/AddisonTech/Niagara_MCP) (an import of [mefodiytr/niagaramcp](https://github.com/mefodiytr/niagaramcp), with my standalone build for Niagara 4.14 and 4.15 and my alarm tool fixes)
 
 ## Other builds
 
@@ -36,6 +29,7 @@ Industrial automation taught me how things actually break. Most of what I build 
 |---|---|
 | [Stoa](https://github.com/AddisonTech/Stoa) | Daily stock trading system that has to beat just holding SPY, on risk, before it touches real money. Pre-registered trials and walk-forward validation, with every result published. [Report](https://addisontech.github.io/Stoa/) |
 | [Easymoose-racing-software](https://github.com/AddisonTech/Easymoose-racing-software) | RFID chip timing for road races, built for my wife's running company. First live race: 18,344 tag reads, 143 finishers, results posted the same morning |
+| [Alfred](https://github.com/AddisonTech/Alfred) | A personal AI assistant with memory you own, kept as plain text in your own private repo. Permanent memory waits for your yes |
 
 I also run [Sixophor Software](https://sixophor.com/), a family-run studio in Upstate South Carolina building websites, dashboards and workflow automation for small businesses.
 
